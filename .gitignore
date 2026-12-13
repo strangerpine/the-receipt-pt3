@@ -1,0 +1,12 @@
+# Private configuration and machine-specific files
+.env
+.env.*
+!.env.example
+!.env.sample
+.vercel/
+.claude/settings.local.json
+*.pem
+*.p12
+*.pfx
+*.key
+.DS_Store
